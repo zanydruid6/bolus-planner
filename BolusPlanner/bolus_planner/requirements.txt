@@ -1,0 +1,13 @@
+numpy>=1.26
+scipy>=1.11
+scikit-image>=0.22
+pydicom>=2.4
+nibabel>=5.0
+trimesh>=4.0
+numpy-stl>=3.0
+matplotlib>=3.8
+PySide6>=6.6
+pylibjpeg>=2.0        # only for JPEG-compressed DICOM
+pylibjpeg-libjpeg
+pylibjpeg-openjpeg
+pytest

@@ -1,0 +1,17 @@
+[
+ {"id": "head_ap", "title": "Head - AP scalp field", "file": "head_ct_slice_693_UNCR.dcm",
+  "description": "Real head CT slice (0.48 mm, HFS). Direct anterior field over the vertex/forehead curvature. Good test of a strongly curved convex surface.",
+  "beams": [{"name": "AP", "gantry": 0, "collimator": 0, "couch": 0, "field_x": 80, "field_y": 80, "energy": "6X", "weight": 1.0}], "iso_depth": 15, "extrude_mm": 120, "difficulty": "typical"},
+ {"id": "head_oblique", "title": "Head - 30 deg oblique", "file": "head_ct_slice_693_UNCR.dcm",
+  "description": "Same real head slice with a 30 deg gantry angle: oblique incidence, where the thickness model is least accurate. Expect an edge-coverage warning.",
+  "beams": [{"name": "Obl30", "gantry": 30, "collimator": 0, "couch": 0, "field_x": 70, "field_y": 70, "energy": "6X", "weight": 1.0}], "iso_depth": 15, "extrude_mm": 120, "difficulty": "moderate"},
+ {"id": "abdomen_ap", "title": "Abdomen - AP field", "file": "abdomen_ct_slice.dcm",
+  "description": "Real abdominal CT slice (0.86 mm). Large flat-to-gently-curved anterior wall with skin folds.",
+  "beams": [{"name": "AP", "gantry": 0, "collimator": 0, "couch": 0, "field_x": 80, "field_y": 80, "energy": "6X", "weight": 1.0}], "iso_depth": 15, "extrude_mm": 120, "difficulty": "typical"},
+ {"id": "neck_posterior", "title": "Neck / upper back - posterior field", "file": "neck_ct_slice.dcm",
+  "description": "Real CT slice through the lower neck/upper thorax (0.29 mm, feet-first supine). Posterior field (gantry 180) over the spine.",
+  "beams": [{"name": "PA", "gantry": 180, "collimator": 0, "couch": 0, "field_x": 80, "field_y": 80, "energy": "6X", "weight": 1.0}], "iso_depth": 15, "extrude_mm": 120, "difficulty": "typical"},
+ {"id": "neck_airway", "title": "Neck with airway - challenging", "file": "headneck_shoulder_ct_slice.dcm",
+  "description": "Real head-and-neck slice with airway, chin and shoulder slopes. Deliberately hard: the model cannot cover this well, and the app should warn you. Shows the limits.",
+  "beams": [{"name": "AP", "gantry": 0, "collimator": 0, "couch": 0, "field_x": 40, "field_y": 40, "energy": "6X", "weight": 1.0}], "iso_depth": 25, "extrude_mm": 100, "difficulty": "challenging"}
+]
